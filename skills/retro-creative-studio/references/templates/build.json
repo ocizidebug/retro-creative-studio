@@ -1,0 +1,40 @@
+{
+  "status": "draft",
+  "version": null,
+  "root": ".",
+  "profile": {
+    "width": null,
+    "height": null,
+    "fps": null,
+    "start_frame": 0,
+    "end_frame_exclusive": null,
+    "sample_rate": 48000,
+    "color": "BT.709",
+    "pixel_format": "yuv420p",
+    "missing_frames_allowed": 0
+  },
+  "inputs": [
+    {
+      "path": null,
+      "sha256": null,
+      "role": null,
+      "rights": null
+    }
+  ],
+  "voice": null,
+  "scene_table": null,
+  "fonts": [],
+  "tools_and_versions": {},
+  "render_command_argv": [],
+  "proofs": [],
+  "checks": [],
+  "author_decisions": [],
+  "outputs": [
+    {
+      "path": null,
+      "sha256": null,
+      "streams": null
+    }
+  ],
+  "mode": null
+}

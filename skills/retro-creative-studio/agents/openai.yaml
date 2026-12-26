@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retro Creative Studio"
+  short_description: "Ретрокомпьютерный 2D-монтаж для SHORT и LONG"
+  default_prompt: "Используй $retro-creative-studio для раскадровки SHORT по сценарию из текущей папки. Отметь ключевые слова, действия и паузы."
